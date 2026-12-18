@@ -45,14 +45,11 @@ themeBtn.addEventListener("click", () => {
   localStorage.setItem("theme", next);
 });
 
-// ---------- Scroll reveal + skill bars ----------
+// ---------- Scroll reveal ----------
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
       entry.target.classList.add("visible");
-      entry.target.querySelectorAll(".fill").forEach(bar => {
-        bar.style.width = bar.dataset.level + "%";
-      });
       observer.unobserve(entry.target);
     }
   });
