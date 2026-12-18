@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Davram A. Javier" />
+  <title>Davram A. Javier | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar">
+    <a href="#hero" class="logo">Davram A. Javier</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">&#9776;</button>
+    <nav id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">&#9790;</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section id="hero" class="hero">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Davram A. Javier</h1>
+        <h2>Aspiring <span id="typing"></span><span class="cursor">|</span></h2>
+        <p class="hero-sub">A short one-line introduction about you and what you are passionate about.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/YOUR-USERNAME/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="hero-photo reveal">
+        <img src="images/profile.png" alt="Profile photo of Davram A. Javier"
+             onerror="this.style.display='none'; this.parentElement.classList.add('no-photo');" />
+        <span class="photo-fallback">YN</span>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="about-grid reveal">
+        <div>
+          <p>Write 2-3 sentences introducing yourself: who you are, where you are from, and what you study.</p>
+          <p>Add another short paragraph about your career goals, interests, and what you hope to learn or build.</p>
+        </div>
+        <ul class="info-list">
+          <li><strong>Name:</strong> Davram A. Javier</li>
+          <li><strong>Location:</strong> General Santos City, Philippines</li>
+          <li><strong>Email:</strong> youremail@example.com</li>
+          <li><strong>Status:</strong> Student / Open to opportunities</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section alt">
+      <h2 class="section-title reveal">Technical Skills</h2>
+      <div class="skills-grid">
+
+        <div class="card reveal">
+          <h3>Frontend</h3>
+          <div class="skill"><span>HTML &amp; CSS</span><div class="bar"><div class="fill" data-level="85"></div></div></div>
+          <div class="skill"><span>JavaScript</span><div class="bar"><div class="fill" data-level="70"></div></div></div>
+        </div>
+
+        <div class="card reveal">
+          <h3>Backend &amp; Databases</h3>
+          <div class="skill"><span>Python</span><div class="bar"><div class="fill" data-level="75"></div></div></div>
+          <div class="skill"><span>Java</span><div class="bar"><div class="fill" data-level="70"></div></div></div>
+          <div class="skill"><span>MySQL</span><div class="bar"><div class="fill" data-level="65"></div></div></div>
+        </div>
+
+        <div class="card reveal">
+          <h3>Tools &amp; Other</h3>
+          <div class="skill"><span>Git &amp; GitHub</span><div class="bar"><div class="fill" data-level="70"></div></div></div>
+          <div class="skill"><span>VS Code</span><div class="bar"><div class="fill" data-level="90"></div></div></div>
+          <div class="skill"><span>Communication</span><div class="bar"><div class="fill" data-level="80"></div></div></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education" class="section">
+      <h2 class="section-title reveal">Educational Background</h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <span class="date">2023 - Present</span>
+          <h3>Bachelor of Science in Information Technology</h3>
+          <p>Your University / College Name, City</p>
+          <p class="muted">Add honors, relevant courses, or achievements here.</p>
+        </div>
+
+        <div class="timeline-item reveal">
+          <span class="date">2021 - 2023</span>
+          <h3>Senior High School (Your Strand)</h3>
+          <p>Your Senior High School Name</p>
+        </div>
+
+        <div class="timeline-item reveal">
+          <span class="date">2017 - 2021</span>
+          <h3>Junior High School</h3>
+          <p>Your Junior High School Name</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="section alt">
+      <h2 class="section-title reveal">Work Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <span class="date">Month Year - Month Year</span>
+          <h3>Your Role / Internship / Part-time Job</h3>
+          <p>Company or Organization Name</p>
+          <p class="muted">Describe what you did and what you learned. If you have no work experience yet, list volunteer work, school organizations, or freelance jobs.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <h2 class="section-title reveal">Projects &amp; Accomplishments</h2>
+      <div class="projects-grid">
+
+        <article class="project reveal">
+          <div class="project-img">Project Screenshot</div>
+          <div class="project-body">
+            <h3>Project One</h3>
+            <p>Short description of the project, the problem it solves, and your role.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a href="https://github.com/YOUR-USERNAME/project-one" target="_blank" rel="noopener" class="link">View Project &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-img">Project Screenshot</div>
+          <div class="project-body">
+            <h3>Project Two</h3>
+            <p>Short description of the project, the problem it solves, and your role.</p>
+            <div class="tags"><span>Python</span><span>MySQL</span></div>
+            <a href="https://github.com/YOUR-USERNAME/project-two" target="_blank" rel="noopener" class="link">View Project &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-img">Project Screenshot</div>
+          <div class="project-body">
+            <h3>Project Three</h3>
+            <p>Short description of the project, the problem it solves, and your role.</p>
+            <div class="tags"><span>Java</span></div>
+            <a href="https://github.com/YOUR-USERNAME/project-three" target="_blank" rel="noopener" class="link">View Project &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+
+      <h3 class="sub-title reveal">Certificates &amp; Awards</h3>
+      <ul class="awards reveal">
+        <li><strong>Certificate / Award Name</strong> - Issuer, Year</li>
+        <li><strong>Certificate / Award Name</strong> - Issuer, Year</li>
+      </ul>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section alt">
+      <h2 class="section-title reveal">Get in Touch</h2>
+      <p class="center reveal">Have a project in mind or want to connect? Send me a message!</p>
+
+      <div class="contact-grid reveal">
+        <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+          <p id="formStatus" class="muted"></p>
+        </form>
+
+        <div class="contact-info">
+          <p><strong>Email:</strong> <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+          <p><strong>Phone:</strong> +63 900 000 0000</p>
+          <p><strong>Location:</strong> General Santos City, Philippines</p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">github.com/YOUR-USERNAME</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/YOUR-USERNAME/" target="_blank" rel="noopener">linkedin.com/in/YOUR-USERNAME</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Davram A. Javier. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
